@@ -1,0 +1,20 @@
+Version: 1.0.2
+Date: 1.0.2
+  Info:
+    - After a very long hiatus, 2 new deck skins have been added!
+  Features:
+    - Otherside deck
+    - Metals deck
+----------------------------------------
+Version: 1.0.1
+Date: 03-08-2025
+  Changes:
+    - Replaced localization with appropriate suit names, hopefully it works
+    - Added suit-specific colors to texts
+----------------------------------------
+Version: 1.0.2
+Date: 25-07-2025
+  Features
+    - Original release
+    - Features a full 4 suits deck of cards replacing suits with minecraft materials
+    - The deck exist in both low contrast and high contrast variants

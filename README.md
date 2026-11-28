@@ -1,7 +1,7 @@
 Minecraft decks - with custom suits and faces!
 v1.0.2
 
-Requires Steammodded {https://github.com/Steamodded/smods?tab=readme-ov-file}
+Requires Steammodded: https://github.com/Steamodded/smods?tab=readme-ov-file
 Installation:
 1) Follow the steammodded installation process
 2) Extract the "MC_deck_[edition]" folders you want to try in the 'mods' folder
@@ -29,35 +29,10 @@ Clubs    - Glowberries     | A - Flowering Azalea Bush | J - Dripleaves & Spore 
 Diamonds - Amethyst Shards | A - Amethyst Geode slice  | J - Amethyst Clusters          | Q - Amethyst Allay | K - Amethyst Geode
 
 ========================================
-
+CREDITS
 Modding by Supershadow30, reusing template deck lua.
 Sprite work arranged by Supershadow30, using default sprites from the minecraft wiki, official and unofficial renders.
 
 SHOUTOUTS
-RTurtle3D   - Creator of "Minecraft 3D-ish Card Skin" | Inspired this mod
+RTurtle3D   - Creator of "Minecraft 3D-ish Card Skin" | Inspired this mod (the Basic Edition)
 Siren Bread - Creator of "Incrediblocks: Otherside"   | Inspired the Otherside deck designs
-
-========================================
-
-Changelog
-----------------------------------------
-Version: 1.0.2
-Date: 1.0.2
-  Info:
-    - After a very long hiatus, 2 new deck skins have been added!
-  Features:
-    - Otherside deck
-    - Metals deck
-----------------------------------------
-Version: 1.0.1
-Date: 03-08-2025
-  Changes:
-    - Replaced localization with appropriate suit names, hopefully it works
-    - Added suit-specific colors to texts
-----------------------------------------
-Version: 1.0.2
-Date: 25-07-2025
-  Features
-    - Original release
-    - Features a full 4 suits deck of cards replacing suits with minecraft materials
-    - The deck exist in both low contrast and high contrast variants
