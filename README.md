@@ -2,6 +2,7 @@ Minecraft decks - with custom suits and faces!
 v1.0.2
 
 Requires Steammodded: https://github.com/Steamodded/smods?tab=readme-ov-file
+
 Installation:
 1) Follow the steammodded installation process
 2) Extract the "MC_deck_[edition]" folders you want to try in the 'mods' folder
@@ -34,9 +35,9 @@ OTHERSIDE EDITION (features HC variant)
 ---
 
 CREDITS
-Modding by Supershadow30, reusing template deck lua.
-Sprite work arranged by Supershadow30, using default sprites from the minecraft wiki, official and unofficial renders.
+- Modding by Supershadow30, reusing a template deck.lua file
+- Sprite work arranged by Supershadow30, using default sprites from the minecraft wiki, official and unofficial renders.
 
 SHOUTOUTS
-RTurtle3D   - Creator of "Minecraft 3D-ish Card Skin" | Inspired this mod (the Basic Edition)
-Siren Bread - Creator of "Incrediblocks: Otherside"   | Inspired the Otherside deck designs
+- RTurtle3D   - Creator of "Minecraft 3D-ish Card Skin" | Inspired this mod (the Basic Edition)
+- Siren Bread - Creator of "Incrediblocks: Otherside"   | Inspired the Otherside deck designs
